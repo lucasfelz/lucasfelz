@@ -1,0 +1,16 @@
+# Lucas Felz
+
+Technical Support N2 > Application Security
+
+Estudando Red Team na prática: homelab com GOAD, AD attacks, CTFs.
+Construindo o caminho pra BSCP.
+
+## Stack atual
+- FortiGate | OPNsense | MikroTik | Zabbix
+- Python | Java | Bash
+- Proxmox | Kali
+
+## Projetos em destaque
+- 🏠 goad-homelab — lab de AD attacks com GOAD
+- 🔍 simple-portscanner — port scanner em Python
+- 📝 cyberkyusho.com — writeups de CTF
