@@ -2,7 +2,7 @@
 
 Technical Support N2 > Application Security
 
-Estudando App Sec na prática: homelab com WEB GOAD, Application attacks, CTFs.
+Estudando App Sec na prática: homelab com WEB GOAT, Application attacks, CTFs.
 Construindo o caminho pra BSCP.
 
 ## Stack atual
