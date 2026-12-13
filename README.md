@@ -1,49 +1,72 @@
 # Hi, I'm Lucas Felz 👋
 
-**Offensive Security Student | Penetration Testing | Cybersecurity**
+**Cybersecurity | Offensive Security | Network Security | Penetration Testing**
 
 ## About Me
 
-I'm an IT professional with a background in technical support, networking, and infrastructure, currently pursuing a career in Offensive Security.
+I'm an IT professional with a background in networking, infrastructure, and technical support, currently building my career in Offensive Security.
 
-My interests include penetration testing, vulnerability assessment, web security, and understanding how systems can be exploited. I'm also increasingly interested in programming, software development, source code analysis, and secure coding practices.
+My professional experience includes enterprise network infrastructure, firewall administration, connectivity troubleshooting, VPNs, routing, and network security.
 
-I believe that understanding how software is built is essential to understanding how vulnerabilities emerge and how they can be exploited.
+I have hands-on experience with technologies such as Fortinet FortiGate, MikroTik, IPsec, SSL VPN, VLANs, OSPF, BGP, and SD-WAN.
+
+My technical interests focus on understanding how systems and networks work, identifying security weaknesses, and exploring how vulnerabilities can be discovered and exploited.
+
+I'm particularly interested in:
+
+- Network Penetration Testing
+- Infrastructure Security
+- Linux and Windows Security
+- Network Protocol Analysis
+- Vulnerability Research
+- Reverse Engineering
+- Systems Programming
+- Low-Level Security
+
+I believe that understanding the underlying technologies is essential to becoming an effective security professional.
 
 ## Currently Working On
 
 - Practicing penetration testing through hands-on labs and CTF challenges.
-- Building and documenting Active Directory attack environments with GOAD.
-- Exploring web application vulnerabilities through OWASP WebGoat.
-- Improving programming skills with C, Python, and Java.
-- Studying secure coding, code analysis, and vulnerability research.
+- Building and documenting Active Directory attack environments using GOAD.
+- Developing programming fundamentals with C and Python.
+- Studying Linux internals, operating systems, and computer architecture.
+- Exploring network protocols, TCP/IP, and network security.
+- Improving my understanding of memory management and low-level programming.
+- Studying vulnerability analysis and exploitation fundamentals.
 
-## Skills
+## Technical Skills & Technologies
 
-### Security
+### Cybersecurity
 
 ![Penetration Testing](https://img.shields.io/badge/-Penetration_Testing-red?style=flat)
 ![Offensive Security](https://img.shields.io/badge/-Offensive_Security-darkred?style=flat)
-![Web Security](https://img.shields.io/badge/-Web_Security-orange?style=flat)
-![Active Directory](https://img.shields.io/badge/-Active_Directory-blue?style=flat)
-![Vulnerability Assessment](https://img.shields.io/badge/-Vulnerability_Assessment-purple?style=flat)
 ![Network Security](https://img.shields.io/badge/-Network_Security-green?style=flat)
+![Infrastructure Security](https://img.shields.io/badge/-Infrastructure_Security-blue?style=flat)
+![Vulnerability Assessment](https://img.shields.io/badge/-Vulnerability_Assessment-purple?style=flat)
+![Active Directory](https://img.shields.io/badge/-Active_Directory-blue?style=flat)
 
-### Tools & Technologies
+### Networking & Infrastructure
+
+![Fortinet](https://img.shields.io/badge/-Fortinet-red?style=flat&logo=fortinet&logoColor=white)
+![MikroTik](https://img.shields.io/badge/-MikroTik-blue?style=flat)
+![OPNsense](https://img.shields.io/badge/-OPNsense-orange?style=flat)
+![TCP/IP](https://img.shields.io/badge/-TCP%2FIP-blue?style=flat)
+![IPsec](https://img.shields.io/badge/-IPsec-green?style=flat)
+![Linux](https://img.shields.io/badge/-Linux-black?style=flat&logo=linux&logoColor=white)
+
+### Security Tools
 
 ![Kali Linux](https://img.shields.io/badge/-Kali_Linux-blue?style=flat&logo=kalilinux&logoColor=white)
 ![Burp Suite](https://img.shields.io/badge/-Burp_Suite-orange?style=flat)
 ![Metasploit](https://img.shields.io/badge/-Metasploit-blue?style=flat)
 ![Nmap](https://img.shields.io/badge/-Nmap-darkgreen?style=flat)
 ![Wireshark](https://img.shields.io/badge/-Wireshark-blue?style=flat&logo=wireshark&logoColor=white)
-![Fortinet](https://img.shields.io/badge/-Fortinet-red?style=flat&logo=fortinet&logoColor=white)
-![OPNsense](https://img.shields.io/badge/-OPNsense-orange?style=flat)
 
-### Programming Languages
+### Programming
 
 ![C](https://img.shields.io/badge/-C-blue?style=flat&logo=c&logoColor=white)
 ![Python](https://img.shields.io/badge/-Python-yellow?style=flat&logo=python&logoColor=black)
-![Java](https://img.shields.io/badge/-Java-red?style=flat&logo=openjdk&logoColor=white)
 ![Bash](https://img.shields.io/badge/-Bash-black?style=flat&logo=gnubash&logoColor=white)
 
 ## Certifications
@@ -65,10 +88,8 @@ I believe that understanding how software is built is essential to understanding
 
 | Project | Description |
 |---|---|
-| [goad-homelab](https://github.com/lucasfelz/goad-homelab) | Active Directory attack lab using GOAD. |
+| [goad-homelab](https://github.com/lucasfelz/goad-homelab) | Active Directory attack lab built with GOAD for hands-on offensive security practice. |
 | [simple-portscanner](https://github.com/lucasfelz/simple-portscanner) | Multithreaded TCP port scanner developed in Python. |
-| [Java-From-Scratch](https://github.com/lucasfelz/Java-From-Scratch) | Learning core Java programming fundamentals from scratch. |
-| [webgoat-appsec-research-lab](https://github.com/lucasfelz/webgoat-appsec-research-lab) | Hands-on research into web application vulnerabilities. |
 
 ## Connect
 
